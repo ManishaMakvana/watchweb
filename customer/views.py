@@ -3,7 +3,7 @@ from .forms import cust_register_form, cust_login_form
 from manager .models import watchhome
 
 # Create your views here.
-def homepage(request):
+def index(request):
      watch = watchhome.objects.all()
      return render(request,'index.html',{'watches':watch})
 

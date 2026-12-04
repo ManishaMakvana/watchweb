@@ -23,7 +23,7 @@ from manager.views import *
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('',homepage,name='home'),
+    path('',index,name='index'),
     path('details/',detilswatch),
     path('register/',crgister_view),
     path('login/',clogin_view),
